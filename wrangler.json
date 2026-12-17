@@ -1,0 +1,5 @@
+{
+  "name": "m3-medical-relay",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01"
+}
