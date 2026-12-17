@@ -28,7 +28,7 @@ export default {
         });
       }
 
-      const model = body.model || "gemini-2.5-flash";
+      const model = "gemini-3.5-flash-lite";
       const host = ["generativelanguage", "googleapis", "com"].join(".");
       const geminiUrl = `https://${host}/v1beta/models/${model}:generateContent?key=${apiKey}`;
       const payload = body.payload ? body.payload : body;
